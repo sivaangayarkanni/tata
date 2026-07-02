@@ -1,0 +1,34 @@
+# EdgeRakshak AI - Python Dependencies
+
+# Core ROS2 Dependencies
+rclpy>=3.3.0
+sensor_msgs
+std_msgs
+cv_bridge
+image_geometry
+
+# Computer Vision
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# YOLO Detection
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Inference Optimization (Optional)
+onnxruntime>=1.15.0          # For ONNX inference
+# onnxruntime-gpu>=1.15.0    # For GPU ONNX inference
+# tensorrt>=8.6.0            # For TensorRT optimization (NVIDIA only)
+
+# Utilities
+PyYAML>=6.0
+scipy>=1.10.0
+
+# Audio/TTS (Vehicle Controller)
+gTTS>=2.3.0
+pygame>=2.5.0
+
+# Optional: GPS and sensors
+# gpsd-py3>=0.3.0
+# pyserial>=3.5
